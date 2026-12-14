@@ -185,3 +185,27 @@ dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border:
   .hero{min-height:min(850px,100svh)}
   .hero-photo{object-position:65% center}
 }
+
+.header .logo{width:clamp(100px,11vw,132px)}
+.header .button{min-height:36px;padding:6px 16px;font-size:13px}
+.hero .eyebrow{font-size:.65rem;margin-bottom:14px}
+.hero-description{font-size:clamp(14px,1.2vw,16px);max-width:35ch}
+.results{width:calc(100% - 64px);max-width:1360px}
+.gallery button{aspect-ratio:3/4}
+.reviews h2{max-width:18ch}
+
+@media(max-width:800px){
+  .header .nav{min-height:56px}
+  .hero-content{padding-top:128px;padding-bottom:82px}
+  .hero-description{margin-block:12px 16px}
+  .hero .actions{gap:8px}
+  .hero .actions .button{min-height:44px;padding:9px 13px;font-size:13px}
+  .results{width:calc(100% - 24px)}
+  .compare{aspect-ratio:1.25}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .reviews{gap:16px}
+  .reviews h2{font-size:clamp(26px,6vw,34px)}
+  .reviews .eyebrow{font-size:.68rem;margin-bottom:12px}
+  .review-card blockquote{font-size:15px;line-height:1.5}
+  .review-card .button{font-size:13px;min-height:44px}
+}
