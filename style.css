@@ -120,7 +120,7 @@ dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border:
 [hidden]{display:none!important}
 
 .header{position:absolute;inset:0 0 auto;background:linear-gradient(#0a0a0abe,transparent)}
-.header .nav{position:relative}
+.header .nav{position:relative;padding-top:8px}
 .header .logo{filter:drop-shadow(0 2px 12px #000a)}
 .hero{margin:0;border-radius:0;min-height:max(660px, 100svh)}
 .hero-content{padding-top:112px}
