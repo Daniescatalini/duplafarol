@@ -157,12 +157,19 @@ dialog button{position:absolute;top:8px;right:8px;width:44px;height:44px;border:
   .coverage iframe{height:300px}
   .video-feed{grid-auto-columns:calc((100% - 12px)/2);gap:12px}
 }
-@media(max-width:490px){.video-feed{grid-auto-columns:85%}}
+
 
 .facts{margin-top:clamp(46px,7vw,104px);padding-top:0}
 .facts .metric{color:inherit;font-variant-numeric:tabular-nums}
 
-@media(max-width:490px){.video-feed video{aspect-ratio:9/16}}
+@media(max-width:800px){
+  .gallery [data-photo="black"]{display:none}
+  .video-feed{grid-auto-columns:100%}
+  .video-feed figure{scroll-snap-align:center}
+  .video-feed video{width:min(100%,340px);margin-inline:auto;aspect-ratio:9/16}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .facts .metric{font-size:clamp(16px,4.9vw,23px);white-space:nowrap}
+}
 
 .reviews{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding-block:clamp(56px,8vw,112px)}
 .reviews h2{font-size:clamp(32px,4.3vw,56px);max-width:13ch}

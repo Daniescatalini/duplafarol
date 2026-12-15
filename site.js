@@ -45,18 +45,19 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 }
 
 const studioVideos = [
-  { src: 'assets/video-1.mp4', title: 'Restauração de faróis · vídeo 1' },
-  { src: 'assets/video-2.mp4', title: 'Restauração de faróis · vídeo 2' },
-  { src: 'assets/video-3.mp4', title: 'Restauração de faróis · vídeo 3' }
+  { src: 'assets/video-1.mp4', poster: 'assets/farol-carro-prata-antes-restauracao.webp', title: 'Restauração de faróis · vídeo 1' },
+  { src: 'assets/video-2.mp4', poster: 'assets/antes-depois-farol-carro-branco.webp', title: 'Restauração de faróis · vídeo 2' },
+  { src: 'assets/video-3.mp4', poster: 'assets/antes-depois-farol-carro-vermelho.webp', title: 'Restauração de faróis · vídeo 3' }
 ];
 if (studioVideos.length) {
   document.querySelector('#videos').hidden = false;
   document.querySelector('#videos-nav').hidden = false;
   const feed = document.querySelector('.video-feed');
-  studioVideos.forEach(({ src, title }) => {
+  studioVideos.forEach(({ src, poster, title }) => {
     const item = document.createElement('figure');
     const video = document.createElement('video');
     video.src = src;
+    video.poster = poster;
     video.controls = true;
     video.defaultMuted = true;
     video.muted = true;
