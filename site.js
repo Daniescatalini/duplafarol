@@ -1,7 +1,7 @@
 const whatsapp = '5519987391153';
 const messages = {
-  particular: 'Olá! Gostaria de um orçamento para restauração dos faróis em Piracicaba. Vou enviar o modelo do carro, meu bairro e fotos dos faróis.',
-  loja: 'Olá! Tenho uma loja de veículos em Piracicaba e gostaria de consultar as condições especiais para lojistas.'
+  particular: 'Olá! Vim pelo site da Dupla Farol e gostaria de um orçamento para restauração dos faróis em Piracicaba. Vou enviar o modelo do carro, meu bairro e fotos dos faróis.',
+  loja: 'Olá! Vim pelo site da Dupla Farol. Tenho uma loja de veículos em Piracicaba e gostaria de consultar as condições especiais para lojistas.'
 };
 
 document.querySelectorAll('[data-wa]').forEach((link) => {
